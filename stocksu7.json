@@ -1,14 +1,14 @@
 {
     "Global Quote": {
         "01. symbol": "AAPL",
-        "02. open": "336.1950",
-        "03. high": "342.5900",
-        "04. low": "336.0000",
-        "05. price": "342.0100",
-        "06. volume": "39085316",
-        "07. latest trading day": "2026-12-21",
-        "08. previous close": "337.7600",
-        "09. change": "4.2500",
-        "10. change percent": "1.2583%"
+        "02. open": "345.0250",
+        "03. high": "345.6200",
+        "04. low": "340.7200",
+        "05. price": "341.5400",
+        "06. volume": "32468754",
+        "07. latest trading day": "2026-12-22",
+        "08. previous close": "342.0100",
+        "09. change": "-0.4700",
+        "10. change percent": "-0.1374%"
     }
 }
